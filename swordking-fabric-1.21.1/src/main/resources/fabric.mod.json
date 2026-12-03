@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "swordking",
+  "version": "${version}",
+  "name": "SwordKing Mod",
+  "description": "Starte mit einem Holzschwert, verbessere dich nach jedem Kill ueber 5 Custom-Schwerter bis zum Koenig (Creative) und crafte 5 Holzplanken-Ruestungen.",
+  "authors": [
+    "SwordKing"
+  ],
+  "license": "MIT",
+  "icon": "assets/swordking/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.swordking.SwordKingMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
